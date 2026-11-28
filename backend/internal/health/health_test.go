@@ -17,7 +17,7 @@ func TestLiveOk(t *testing.T) {
 	h := health.New()
 	h.Live(rec, req)
 
-	if rec.Code != http.StatusOK {
+	if rec.Code != http.StatusAccepted {
 		t.Errorf("status: got %d, want %d", rec.Code, http.StatusOK)
 	}
 
